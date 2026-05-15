@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="낮보다 밤이 더 아름다운 도시, 진주시 공식 관광 웹사이트" />
+  <title>JINJU — 낮보다 밤이 더 아름다운 도시</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       STICKY HEADER
+  ══════════════════════════════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-en">JINJU</span>
+        <span class="logo-kr">진주</span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="#today" class="nav-link">오늘의 진주</a>
+        <a href="#spots" class="nav-link">명소</a>
+        <a href="#course" class="nav-link">여행코스</a>
+        <a href="#food" class="nav-link">먹거리</a>
+        <a href="#festival" class="nav-link">축제</a>
+        <a href="#guide" class="nav-link">여행정보</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="mobileMenu">
+      <a href="#today" class="nav-link-m">오늘의 진주</a>
+      <a href="#spots" class="nav-link-m">명소</a>
+      <a href="#course" class="nav-link-m">여행코스</a>
+      <a href="#food" class="nav-link-m">먹거리</a>
+      <a href="#festival" class="nav-link-m">축제</a>
+      <a href="#guide" class="nav-link-m">여행정보</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════
+         1. HERO SECTION
+    ══════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <!-- 남강 야경 느낌의 그라디언트 배경 -->
+        <div class="hero-river-reflection"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow fade-up">경남 진주시 관광 가이드</p>
+        <h1 class="hero-title fade-up delay-1">
+          낮보다 밤이<br />
+          <em>더 아름다운 도시</em>
+        </h1>
+        <p class="hero-subtitle fade-up delay-2">
+          걷다 보면 마음이 쉬어가는 곳<br />남강의 물결 위로 번지는 감성의 도시
+        </p>
+        <div class="hero-cta fade-up delay-3">
+          <a href="#today" class="btn-primary">진주 여행 시작하기</a>
+          <a href="#spots" class="btn-ghost">명소 둘러보기</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+
+      <div class="hero-bottom-info">
+        <div class="hero-stat">
+          <strong>23°C</strong><span>현재 기온</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>19:42</strong><span>일몰까지 2시간</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <strong>유등축제</strong><span>10월 개최 예정</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         2. TODAY'S JINJU
+    ══════════════════════════════════════ -->
+    <section class="today-jinju" id="today">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Today's Jinju</span>
+          <h2 class="section-title">지금 이 순간의 진주</h2>
+          <p class="section-desc">트렌디하고 감성적인 도시, 진주가 당신을 기다립니다</p>
+        </div>
+
+        <div class="keyword-grid reveal">
+          <div class="keyword-card kw-large">
+            <div class="kw-icon">🌙</div>
+            <span class="kw-tag">#야경도시</span>
+            <p class="kw-desc">대한민국 3대 야경 도시로 선정된 진주의 밤</p>
+          </div>
+          <div class="keyword-card">
+            <div class="kw-icon">🚶</div>
+            <span class="kw-tag">#감성산책</span>
+            <p class="kw-desc">남강변 산책로의 조용한 밤바람</p>
+          </div>
+          <div class="keyword-card">
+            <div class="kw-icon">🏮</div>
+            <span class="kw-tag">#유등축제</span>
+            <p class="kw-desc">물 위를 수놓는 천 개의 등불</p>
+          </div>
+          <div class="keyword-card">
+            <div class="kw-icon">☕</div>
+            <span class="kw-tag">#로컬감성</span>
+            <p class="kw-desc">진주만의 골목 카페와 로컬 문화</p>
+          </div>
+          <div class="keyword-card kw-wide">
+            <div class="kw-icon">💑</div>
+            <span class="kw-tag">#진주데이트</span>
+            <p class="kw-desc">야경을 배경으로 완성되는 특별한 하루</p>
+          </div>
+          <div class="keyword-card">
+            <div class="kw-icon">🏯</div>
+            <span class="kw-tag">#역사도시</span>
+            <p class="kw-desc">천년의 이야기가 살아 숨쉬는 공간</p>
+          </div>
+        </div>
+
+        <div class="today-quote reveal">
+          <blockquote>
+            "진주는 밤이 되어야 비로소 진짜 얼굴을 드러낸다"
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         3. BEST SPOTS
+    ══════════════════════════════════════ -->
+    <section class="best-spots" id="spots">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Best Spots</span>
+          <h2 class="section-title">진주의 핵심 명소</h2>
+          <p class="section-desc">한 번 가면 다시 찾게 되는 진주의 특별한 장소들</p>
+        </div>
+
+        <div class="spots-filter reveal">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="night">야경 명소</button>
+          <button class="filter-btn" data-filter="history">역사 명소</button>
+          <button class="filter-btn" data-filter="photo">포토 스팟</button>
+          <button class="filter-btn" data-filter="couple">커플 여행</button>
+          <button class="filter-btn" data-filter="healing">힐링 스팟</button>
+        </div>
+
+        <div class="spots-grid">
+          <article class="spot-card reveal" data-category="night history couple">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                <img src="이미지/s1-img1.png" height="100%" width="100%">
+                 <div class="spot-img-overlay">
+                  <span class="spot-category-badge">야경 명소</span>
+                </div>
+              </div>
+              <div class="spot-glow night-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">진주성 · 촉석루</h3>
+              <p class="spot-loc">📍 진주시 남성동</p>
+              <p class="spot-desc">남강을 굽어보는 천년의 성곽. 야간 조명이 켜지면 시간이 멈춘 듯한 풍경이 펼쳐집니다.</p>
+              <div class="spot-meta">
+                <span class="spot-time">🌙 야간 추천</span>
+                <span class="spot-rating">★ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot-card reveal" data-category="night healing couple">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #0a2342 0%, #1a3a5c 50%, #2d6a9f 100%);">
+                <img src="이미지/s1-img2.jpg" width="100%">
+                 <div class="spot-img-overlay">
+                  <span class="spot-category-badge">야경 명소</span>
+                </div>
+              </div>
+              <div class="spot-glow blue-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">남강 유등 산책로</h3>
+              <p class="spot-loc">📍 남강 일대</p>
+              <p class="spot-desc">강물 위를 수놓는 유등과 함께 걷는 낭만적인 밤 산책. 인생 사진을 남기기 최적의 장소.</p>
+              <div class="spot-meta">
+                <span class="spot-time">🌙 해질녘~자정</span>
+                <span class="spot-rating">★ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot-card reveal" data-category="history photo">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #2c1810 0%, #5c3317 50%, #8b4513 100%);">
+                <img src="이미지/s1-img3.jpg" width="100%">
+                <div class="spot-img-overlay">
+                  
+                  <span class="spot-category-badge">역사 명소</span>
+                </div>
+              </div>
+              <div class="spot-glow gold-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">진주 국립박물관</h3>
+              <p class="spot-loc">📍 진주시 남성동</p>
+              <p class="spot-desc">임진왜란의 역사와 가야 문화를 담은 공간. 근대 건축과 자연이 어우러진 특별한 경험.</p>
+              <div class="spot-meta">
+                <span class="spot-time">☀️ 오전 추천</span>
+                <span class="spot-rating">★ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot-card reveal" data-category="photo couple healing">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #1a2e1a 0%, #2d5a2d 50%, #4a8a4a 100%);">
+                <img src="이미지/s1-img4.png">
+                <div class="spot-img-overlay">
+                  <span class="spot-category-badge">포토 스팟</span>
+                </div>
+              </div>
+              <div class="spot-glow green-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">경남과학기술대 벚꽃길</h3>
+              <p class="spot-loc">📍 진주시 가좌동</p>
+              <p class="spot-desc">봄이면 분홍빛 꽃터널이 펼쳐지는 진주 최고의 포토스팟. 인스타 필수 코스.</p>
+              <div class="spot-meta">
+                <span class="spot-time">🌸 봄철 특히 추천</span>
+                <span class="spot-rating">★ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot-card reveal" data-category="healing photo">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #0d1b2a 0%, #1b3a5c 50%, #3a6ea5 100%);">
+                <img src="이미지/s1-img5.png" height="100%" width="100%">
+                <div class="spot-img-overlay">
+                  <span class="spot-category-badge">힐링 스팟</span>
+                </div>
+              </div>
+              <div class="spot-glow blue-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">진양호 공원</h3>
+              <p class="spot-loc">📍 진주시 판문동</p>
+              <p class="spot-desc">광활한 호수와 자연이 만들어내는 고요한 힐링 공간. 일출과 일몰 모두 최고의 뷰.</p>
+              <div class="spot-meta">
+                <span class="spot-time">🌅 일출/일몰 추천</span>
+                <span class="spot-rating">★ 4.6</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="spot-card reveal" data-category="night couple photo">
+            <div class="spot-img-wrap">
+              <div class="spot-img" style="background: linear-gradient(135deg, #1a0a2e 0%, #3d1a6e 50%, #6a2da5 100%);">
+                <img src="이미지/s1-img6.png">
+                <div class="spot-img-overlay">
+                  <span class="spot-category-badge">커플 여행</span>
+                </div>
+              </div>
+              <div class="spot-glow purple-glow"></div>
+            </div>
+            <div class="spot-info">
+              <h3 class="spot-name">망경동 야경 전망대</h3>
+              <p class="spot-loc">📍 진주시 망경동</p>
+              <p class="spot-desc">진주 시내와 남강이 한눈에 내려다보이는 비밀스러운 야경 명소. 커플 필수 코스.</p>
+              <div class="spot-meta">
+                <span class="spot-time">🌙 일몰 후 추천</span>
+                <span class="spot-rating">★ 4.9</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         4. COURSE RECOMMENDATION
+    ══════════════════════════════════════ -->
+    <section class="course-section" id="course">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Travel Course</span>
+          <h2 class="section-title">당신을 위한 여행 코스</h2>
+          <p class="section-desc">목적과 취향에 맞게 설계된 진주 여행 코스</p>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card reveal course-featured">
+            <div class="course-color-bar" style="background: linear-gradient(90deg, #D4A373, #f0c080);"></div>
+            <div class="course-header">
+              <span class="course-type">BEST</span>
+              <h3 class="course-name">야경 감성 코스</h3>
+            </div>
+            <ul class="course-stops">
+              <li>
+                <span class="stop-time">17:00</span>
+                <div class="stop-info">
+                  <strong>진주성 입장</strong>
+                  <span>노을 빛 성벽 감상</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">18:30</span>
+                <div class="stop-info">
+                  <strong>촉석루 야경 포인트</strong>
+                  <span>인생샷 촬영</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">19:30</span>
+                <div class="stop-info">
+                  <strong>남강 유등 산책</strong>
+                  <span>강변 야경 감상</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">21:00</span>
+                <div class="stop-info">
+                  <strong>망경동 전망대</strong>
+                  <span>진주 전경 파노라마</span>
+                </div>
+              </li>
+            </ul>
+            <div class="course-meta">
+              <span>⏱ 4-5시간</span>
+              <span>🌙 저녁 추천</span>
+              <span>📍 5km 이내</span>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-color-bar" style="background: linear-gradient(90deg, #3A6EA5, #6aa3d5);"></div>
+            <div class="course-header">
+              <span class="course-type">DAY</span>
+              <h3 class="course-name">당일치기 코스</h3>
+            </div>
+            <ul class="course-stops">
+              <li>
+                <span class="stop-time">09:00</span>
+                <div class="stop-info">
+                  <strong>진주 국립박물관</strong>
+                  <span>역사 탐방</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">11:30</span>
+                <div class="stop-info">
+                  <strong>중앙시장 진주냉면</strong>
+                  <span>로컬 먹거리</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">13:00</span>
+                <div class="stop-info">
+                  <strong>경남 수목원</strong>
+                  <span>자연 힐링</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">18:00</span>
+                <div class="stop-info">
+                  <strong>진주성 야경</strong>
+                  <span>마무리 감성</span>
+                </div>
+              </li>
+            </ul>
+            <div class="course-meta">
+              <span>⏱ 종일</span>
+              <span>☀️ 오전 출발</span>
+              <span>📍 15km 이내</span>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-color-bar" style="background: linear-gradient(90deg, #e87a7a, #f0a0a0);"></div>
+            <div class="course-header">
+              <span class="course-type">DATE</span>
+              <h3 class="course-name">데이트 코스</h3>
+            </div>
+            <ul class="course-stops">
+              <li>
+                <span class="stop-time">14:00</span>
+                <div class="stop-info">
+                  <strong>감성 카페 투어</strong>
+                  <span>인스타 카페 순례</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">16:00</span>
+                <div class="stop-info">
+                  <strong>벚꽃길 산책</strong>
+                  <span>커플 포토 타임</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">18:30</span>
+                <div class="stop-info">
+                  <strong>한정식 디너</strong>
+                  <span>진주 대표 음식</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">20:00</span>
+                <div class="stop-info">
+                  <strong>남강 야경 산책</strong>
+                  <span>낭만적인 마무리</span>
+                </div>
+              </li>
+            </ul>
+            <div class="course-meta">
+              <span>⏱ 6-7시간</span>
+              <span>💑 오후 추천</span>
+              <span>📍 10km 이내</span>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-color-bar" style="background: linear-gradient(90deg, #4a9a6a, #7ac09a);"></div>
+            <div class="course-header">
+              <span class="course-type">1N2D</span>
+              <h3 class="course-name">1박2일 코스</h3>
+            </div>
+            <ul class="course-stops">
+              <li>
+                <span class="stop-time">DAY 1</span>
+                <div class="stop-info">
+                  <strong>진주성 + 유등 산책</strong>
+                  <span>첫날 밤 야경 감성</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">DAY 2</span>
+                <div class="stop-info">
+                  <strong>진양호 + 수목원</strong>
+                  <span>자연 힐링 마무리</span>
+                </div>
+              </li>
+            </ul>
+            <div class="course-meta">
+              <span>⏱ 1박 2일</span>
+              <span>🌙 야간 포함</span>
+              <span>📍 20km 이내</span>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-color-bar" style="background: linear-gradient(90deg, #8a6a3a, #c0a070);"></div>
+            <div class="course-header">
+              <span class="course-type">CAFE</span>
+              <h3 class="course-name">감성 카페 코스</h3>
+            </div>
+            <ul class="course-stops">
+              <li>
+                <span class="stop-time">10:00</span>
+                <div class="stop-info">
+                  <strong>구도심 로스터리 카페</strong>
+                  <span>핸드드립 스페셜티</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">13:00</span>
+                <div class="stop-info">
+                  <strong>남강뷰 카페</strong>
+                  <span>뷰맛집 브런치</span>
+                </div>
+              </li>
+              <li>
+                <span class="stop-time">16:00</span>
+                <div class="stop-info">
+                  <strong>골목 감성 베이커리</strong>
+                  <span>로컬 디저트</span>
+                </div>
+              </li>
+            </ul>
+            <div class="course-meta">
+              <span>⏱ 6시간</span>
+              <span>☕ 오전 추천</span>
+              <span>📍 5km 이내</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         5. LOCAL FOOD & CAFE
+    ══════════════════════════════════════ -->
+    <section class="food-section" id="food">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Food & Cafe</span>
+          <h2 class="section-title">진주의 맛과 향</h2>
+          <p class="section-desc">먹는 즐거움이 있어야 여행이 완성됩니다</p>
+        </div>
+
+        <div class="food-masonry reveal">
+          <div class="food-item food-large">
+            <div class="food-img" style="background: linear-gradient(160deg, #1a0a05 0%, #3d1a08 60%, #6b3010 100%);">
+             <img src="이미지/s2-img1.jpeg">
+              <div class="food-badge">진주 대표</div>
+            </div>
+            <div class="food-info">
+              <h3>진주냉면</h3>
+              <p>선지 고명과 함께하는 진주만의 독특한 냉면. 차갑고 진한 육수가 일품.</p>
+              <span class="food-tag">#진주냉면 #로컬맛집 #필수코스</span>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <div class="food-img" style="background: linear-gradient(160deg, #0a1a10 0%, #1a3a20 60%, #2d6b40 100%);">
+             <img src="이미지/s2-img2.jpeg">
+              <div class="food-badge">인기</div>
+            </div>
+            <div class="food-info">
+              <h3>진주 한정식</h3>
+              <p>남도의 정성이 담긴 한상 가득 진주 한정식.</p>
+              <span class="food-tag">#한정식 #남도음식</span>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <div class="food-img" style="background: linear-gradient(160deg, #1a1005 0%, #3a2a10 60%, #6a4a1a 100%);">
+             <img src="이미지/s2-img3.jpeg">
+              <div class="food-badge">NEW</div>
+            </div>
+            <div class="food-info">
+              <h3>로스터리 카페</h3>
+              <p>구도심 골목에 숨어있는 스페셜티 커피 로스터리.</p>
+              <span class="food-tag">#스페셜티 #감성카페</span>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <div class="food-img" style="background: linear-gradient(160deg, #05101a 0%, #0a2030 60%, #1a4060 100%);">
+              <img src="이미지/s2-img4.png">
+              <div class="food-badge">뷰 맛집</div>
+            </div>
+            <div class="food-info">
+              <h3>남강뷰 카페</h3>
+              <p>남강이 한눈에 보이는 테라스 카페. 석양이 지면 최고의 풍경.</p>
+              <span class="food-tag">#남강뷰 #일몰카페</span>
+            </div>
+          </div>
+
+          <div class="food-item food-wide">
+            <div class="food-img" style="background: linear-gradient(160deg, #1a0510 0%, #3a1020 60%, #6a2040 100%);">
+              <img src="이미지/s2-img5.jpeg.png">
+              <div class="food-badge">로컬</div>
+            </div>
+            <div class="food-info">
+              <h3>중앙시장 야시장</h3>
+              <p>밤이 되면 더욱 활기차지는 진주 중앙시장 야시장. 다양한 먹거리와 로컬 감성을 한 번에.</p>
+              <span class="food-tag">#야시장 #로컬감성 #먹거리투어</span>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <div class="food-img" style="background: linear-gradient(160deg, #0a1510 0%, #1a3020 60%, #305040 100%);">
+             <img src="이미지/s2-img6.jpeg"> 
+              <div class="food-badge">힐링</div>
+            </div>
+            <div class="food-info">
+              <h3>전통 찻집</h3>
+              <p>고즈넉한 분위기의 전통 차 문화 체험.</p>
+              <span class="food-tag">#전통차 #힐링공간</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         6. PHOTO SPOT MAP
+    ══════════════════════════════════════ -->
+    <section class="photospot-section" id="photospot">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Photo Spots</span>
+          <h2 class="section-title">인생샷 명소 가이드</h2>
+          <p class="section-desc">진주에서 남기는 특별한 한 장</p>
+        </div>
+
+        <div class="photospot-grid reveal">
+          <div class="ps-card ps-featured">
+            <div class="ps-num">01</div>
+            <div class="ps-content">
+              <h3>촉석루 반영 포인트</h3>
+              <p>남강에 비친 촉석루의 야경 반영 사진은 진주 여행의 핵심 컷</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">🕖 오후 7시 방문 추천</span>
+                <span class="ps-tip tip-camera">📷 광각 렌즈 추천</span>
+                <span class="ps-tip tip-season">🗓 연중 가능</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-num">02</div>
+            <div class="ps-content">
+              <h3>남강 유등 수면 반영</h3>
+              <p>유등 축제 시즌, 수면에 반영되는 천 개의 빛</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">🕗 오후 8시~11시</span>
+                <span class="ps-tip tip-season">🗓 10월 축제 기간</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-num">03</div>
+            <div class="ps-content">
+              <h3>망경동 전망대 야경</h3>
+              <p>진주 시내 전경이 한눈에 펼쳐지는 파노라마 뷰포인트</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">🌅 노을 시간 촬영 추천</span>
+                <span class="ps-tip tip-camera">📷 삼각대 필수</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-num">04</div>
+            <div class="ps-content">
+              <h3>진주성 성벽 계단</h3>
+              <p>고즈넉한 돌계단과 조명의 조화. 영화 속 한 장면 같은 구도</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">🌙 야간 조명 후 방문</span>
+                <span class="ps-tip tip-camera">📷 세로샷 추천</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-num">05</div>
+            <div class="ps-content">
+              <h3>진양호 일출 포인트</h3>
+              <p>이른 아침 안개 낀 진양호의 신비로운 일출 장면</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">🌄 오전 6시 방문 추천</span>
+                <span class="ps-tip tip-season">🗓 가을·봄 특히 추천</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-num">06</div>
+            <div class="ps-content">
+              <h3>구도심 골목 감성샷</h3>
+              <p>세월이 담긴 골목과 레트로 감성의 완벽한 조합</p>
+              <div class="ps-tips">
+                <span class="ps-tip tip-time">☀️ 오후 황금시간대</span>
+                <span class="ps-tip tip-camera">📷 필름 느낌 필터 추천</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         7. FESTIVAL & NIGHT
+    ══════════════════════════════════════ -->
+    <section class="festival-section" id="festival">
+      <div class="festival-bg">
+        <div class="festival-overlay"></div>
+        <div class="festival-lanterns" id="festivalLanterns"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label light">Festival & Night</span>
+          <h2 class="section-title light">유등축제 · 진주의 밤</h2>
+          <p class="section-desc light">물 위를 수놓는 빛의 축제, 대한민국 최고의 야간 축제</p>
+        </div>
+
+        <div class="festival-grid">
+          <div class="festival-info reveal">
+            <div class="festival-card fc-main">
+              <div class="fc-icon">🏮</div>
+              <h3>진주 남강 유등축제</h3>
+              <p>매년 10월, 남강 일대를 수놓는 환상적인 빛의 향연. 역사와 전통이 살아있는 대한민국 대표 야간 축제.</p>
+              <div class="fc-date">
+                <span class="fc-label">2026 개최 예정</span>
+                <strong>10월 3일 ~ 18일</strong>
+              </div>
+            </div>
+
+            <div class="festival-card fc-sub">
+              <div class="fc-icon">🌉</div>
+              <h3>진주성 야간 개장</h3>
+              <p>축제 기간 야간 특별 개장. 조명으로 물든 진주성의 환상적인 야경.</p>
+              <div class="fc-date">
+                <span class="fc-label">운영 시간</span>
+                <strong>18:00 ~ 22:00</strong>
+              </div>
+            </div>
+
+            <div class="festival-card fc-sub">
+              <div class="fc-icon">🎆</div>
+              <h3>불꽃 및 드론 쇼</h3>
+              <p>축제 기간 펼쳐지는 화려한 불꽃과 레이저 퍼포먼스.</p>
+              <div class="fc-date">
+                <span class="fc-label">공연 시간</span>
+                <strong>10월 3일, 10월 18일</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="festival-gallery reveal">
+            <div class="gallery-grid">
+              <div class="gallery-item gi-1" style="background: linear-gradient(135deg, #0a0a1a 0%, #1a1a3a 50%, #2d2d6a 100%);">
+               <img src="이미지/s3-img1.jpg" height="100%"> 
+                <div class="gi-overlay"><span>남강 유등</span></div>
+              </div>
+              <div class="gallery-item gi-2" style="background: linear-gradient(135deg, #1a0510 0%, #3a1030 50%, #7a2060 100%);">
+                <img src="이미지/s3-img2.jpg">
+                <div class="gi-overlay"><span>촉석루 야경</span></div>
+              </div>
+              <div class="gallery-item gi-3" style="background: linear-gradient(135deg, #0a1520 0%, #1a3040 50%, #304060 100%);">
+                <img src="이미지/s3-img3.jpg">
+                <div class="gi-overlay"><span>불꽃쇼</span></div>
+              </div>
+              <div class="gallery-item gi-4" style="background: linear-gradient(135deg, #1a1500 0%, #3a3010 50%, #7a6020 100%);">
+                <img src="이미지/s3-img4.jpg">
+                <div class="gi-overlay"><span>야간 행렬</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         8. SOCIAL LIVE FEED
+    ══════════════════════════════════════ -->
+    <section class="social-section" id="social">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Social Feed</span>
+          <h2 class="section-title">여행자들의 진주</h2>
+          <p class="section-desc">실제 여행자들이 남긴 진주의 순간들</p>
+        </div>
+
+        <div class="social-grid reveal">
+          <div class="social-post sp-tall"> 
+            <div class="sp-img" style="background-image: url(이미지/s4-img1.png); background-size: cover; background-position: center;"></div>
+            <div class="sp-info">
+              <div class="sp-user">
+                <span class="sp-avatar">J</span>
+                <span class="sp-name">여행하는_지수</span>
+              </div>
+              <p class="sp-caption">진주에서 맞이한 밤 🌙 남강의 반영이 너무 아름다웠어요</p>
+              <div class="sp-tags">#오늘의진주 #남강야경 #진주여행</div>
+              <div class="sp-likes">❤️ 2.4K</div>
+            </div>
+          </div>
+
+          <div class="social-post">
+            <div class="sp-img" style="background-image: url(이미지/s4-img2.png); background-size: cover; background-position: center;"></div>
+            <div class="sp-info">
+              <div class="sp-user">
+                <span class="sp-avatar">M</span>
+                <span class="sp-name">민준의_여행기</span>
+              </div>
+              <p class="sp-caption">진주냉면 첫 도전 ✨ 선지 고명이 생각보다 맛있었음!</p>
+              <div class="sp-tags">#진주냉면 #로컬맛집</div>
+              <div class="sp-likes">❤️ 1.8K</div>
+            </div>
+          </div>
+
+          <div class="social-post">
+            <div class="sp-img" style="background-image: url(이미지/s4-img3.png); background-size: cover; background-position: center;"></div>
+            <div class="sp-info">
+              <div class="sp-user">
+                <span class="sp-avatar">S</span>
+                <span class="sp-name">사진가_세연</span>
+              </div>
+              <p class="sp-caption">벚꽃이 지기 전에 🌸 진주 벚꽃길은 매년 와도 설레요</p>
+              <div class="sp-tags">#진주벚꽃 #포토스팟</div>
+              <div class="sp-likes">❤️ 3.1K</div>
+            </div>
+          </div>
+
+          <div class="social-post">
+            <div class="sp-img" style="background-image: url(이미지/s4-img4.png); background-size: cover; background-position: center;"></div>
+            <div class="sp-info">
+              <div class="sp-user">
+                <span class="sp-avatar">H</span>
+                <span class="sp-name">허니문_준혁</span>
+              </div>
+              <p class="sp-caption">진주 유등축제 🏮 물 위의 등불... 말로 표현이 안 돼요 정말</p>
+              <div class="sp-tags">#유등축제 #진주데이트 #커플여행</div>
+              <div class="sp-likes">❤️ 5.6K</div>
+            </div>
+          </div>
+
+          <div class="social-post">
+            <div class="sp-img" style="background-image: url(이미지/s4-img5.png); background-size: cover; background-position: center;"></div>
+            <div class="sp-info">
+              <div class="sp-user">
+                <span class="sp-avatar">Y</span>
+                <span class="sp-name">윤아의_감성일기</span>
+              </div>
+              <p class="sp-caption">구도심 카페에서 한 컷 ☕ 진주 올 때마다 새로운 곳 발견</p>
+              <div class="sp-tags">#로컬카페 #감성진주</div>
+              <div class="sp-likes">❤️ 987</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-hashtags reveal">
+          <span class="ht-tag">#오늘의진주</span>
+          <span class="ht-tag">#남강야경</span>
+          <span class="ht-tag">#진주여행</span>
+          <span class="ht-tag">#진주데이트</span>
+          <span class="ht-tag">#유등축제</span>
+          <span class="ht-tag">#진주맛집</span>
+          <span class="ht-tag">#촉석루</span>
+          <span class="ht-tag">#진주냉면</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         9. SMART GUIDE
+    ══════════════════════════════════════ -->
+    <section class="guide-section" id="guide">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Smart Guide</span>
+          <h2 class="section-title">알아두면 좋은 여행 정보</h2>
+          <p class="section-desc">진주 여행을 더 스마트하게</p>
+        </div>
+
+        <div class="guide-grid reveal">
+          <div class="accordion-group">
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">🚆</span>
+                <span class="acc-title">교통 안내</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>KTX</strong>
+                    <p>진주역 (서울↔진주 2시간 30분)</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>고속버스</strong>
+                    <p>진주시외버스터미널 (서울↔진주 3시간 30분)</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>자가용</strong>
+                    <p>대전통영고속도로 진주IC 이용</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">🅿️</span>
+                <span class="acc-title">주차 안내</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>진주성 공영주차장</strong>
+                    <p>1시간 1,000원 / 최대 1일 6,000원</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>남강변 공영주차장</strong>
+                    <p>무료 (주말 혼잡 예상)</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>축제 기간 특별 주차장</strong>
+                    <p>별도 안내 (셔틀버스 운행)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">🏨</span>
+                <span class="acc-title">숙소 추천</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>남강뷰 호텔</strong>
+                    <p>남강 야경이 보이는 프리미엄 숙소</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>진주성 근처 게스트하우스</strong>
+                    <p>감성 여행자를 위한 로컬 숙소</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>경남혁신도시 비즈니스호텔</strong>
+                    <p>합리적인 비용의 모던 호텔</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-group">
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">ℹ️</span>
+                <span class="acc-title">관광 안내소</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>진주성 관광안내소</strong>
+                    <p>📞 055-749-2480<br />🕐 09:00 ~ 18:00 (연중무휴)</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>진주역 관광안내소</strong>
+                    <p>📞 055-745-5450<br />🕐 09:00 ~ 17:00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">⏰</span>
+                <span class="acc-title">주요 명소 운영 시간</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>진주성</strong>
+                    <p>09:00 ~ 22:00 (입장 마감 21:00)<br />입장료 성인 2,000원</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>국립진주박물관</strong>
+                    <p>09:00 ~ 18:00 (월요일 휴관)<br />무료 입장</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>진양호 공원</strong>
+                    <p>24시간 개방 / 무료</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span class="acc-icon">🌦️</span>
+                <span class="acc-title">날씨 & 방문 적기</span>
+                <span class="acc-arrow">›</span>
+              </button>
+              <div class="accordion-body">
+                <div class="guide-detail">
+                  <div class="gd-item">
+                    <strong>봄 (3월~5월)</strong>
+                    <p>벚꽃 시즌, 야외 활동 최적</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>가을 (9월~11월)</strong>
+                    <p>유등축제 시즌, 야경 최고</p>
+                  </div>
+                  <div class="gd-item">
+                    <strong>겨울 (12월~2월)</strong>
+                    <p>조명 축제, 겨울 야경 감성</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════
+       10. FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-bg">
+      <div class="footer-overlay"></div>
+    </div>
+    <div class="footer-inner container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-en">JINJU</span>
+            <span class="logo-kr">진주</span>
+          </div>
+          <p class="footer-tagline">"당신의 밤이 조금 더 아름다워지는 곳"</p>
+          <p class="footer-address">경남 진주시 남강로 626 진주성 관광안내소<br />📞 055-749-2480</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>관광 안내</h4>
+            <a href="#">진주성</a>
+            <a href="#">국립진주박물관</a>
+            <a href="#">유등축제</a>
+            <a href="#">진양호 공원</a>
+          </div>
+          <div class="footer-col">
+            <h4>여행 정보</h4>
+            <a href="#">교통 안내</a>
+            <a href="#">숙소 예약</a>
+            <a href="#">음식점 안내</a>
+            <a href="#">관광 코스</a>
+          </div>
+          <div class="footer-col">
+            <h4>SNS</h4>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 진주시 관광 · Jinju Tourism Official. All rights reserved.</p>
+        <div class="footer-badges">
+          <span>대한민국 3대 야경도시</span>
+          <span>경남 대표 관광도시</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 CTA -->
+  <div class="mobile-cta" id="mobileCTA">
+    <a href="tel:055-749-2480" class="mcta-call">📞 문의</a>
+    <a href="#today" class="mcta-travel">🗺 여행 시작하기</a>
+  </div>
+
+  <!-- 상단 스크롤 버튼 -->
+  <button class="scroll-top" id="scrollTop" aria-label="상단으로">↑</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
